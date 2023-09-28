@@ -18,3 +18,9 @@ softwareudvilkingsmoddeler
 * vandfaldsmodel
 * agile
 * vandfaldsmodel men det burde være agile
+
+use case:
+
+wireframe:
+
+mockup:
