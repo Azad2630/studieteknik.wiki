@@ -12,3 +12,9 @@
 * [Paragraphs](https://github.com/Azad2630/studieteknik/wiki/Paragraphs)
 
 [vis board](https://github.com/users/Azad2630/projects/3/views/1)
+
+softwareudvilkingsmoddeler
+
+* vandfaldsmodel
+* agile
+* vandfaldsmodel men det burde være agile
