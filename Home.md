@@ -25,6 +25,6 @@ use case:
 
 wireframe:
 
-![wireframe](https://github.com/Azad2630/studieteknik/assets/107842920/1e36d98b-c5e7-4245-bb5c-d01d5df7a461)
+ ![wireframe](https://github.com/Azad2630/studieteknik/assets/107842920/1e36d98b-c5e7-4245-bb5c-d01d5df7a461)
 
 mockup:
