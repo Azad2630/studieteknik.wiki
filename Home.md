@@ -15,9 +15,9 @@
 
 softwareudvilkingsmoddeler
 
-* vandfaldsmodel
-* agile
-* vandfaldsmodel men det burde være agile
+* Agile - jeg har valgt at bruge Agile-udviklingsmetoder med Dette giver os fleksibilitet til at tilpasse os ændringer i vores behov og hurtigt forbedre vores løsning efter behov
+* agile - I denne situation ville det være at bruge Agile-metoder inden for projektstyring og spiludvikling, da de giver mulighed for fleksibilitet og hurtig tilpasning til ændrede krav og markedstendenser
+* vandfaldsmodel - I denne situation er det vandskalaagtig til projektstyring, hvor de beslutter designet på forhånd, og brugerne forventes at lære at bruge appen gennem fastlagte vejledninger
 
 use case:
 
